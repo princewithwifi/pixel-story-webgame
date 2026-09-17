@@ -1,0 +1,15 @@
+{
+  "name": "pixel-story-webgame",
+  "version": "0.1.0",
+  "description": "Simple Phaser pixel-art story game with mock Express backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
